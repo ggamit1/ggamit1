@@ -6,15 +6,6 @@ I have 7+ years of experience building Python APIs, React applications, and AWS 
 
 **Current focus:** Agentic AI and multi-agent workflows, including LLM tool calling, task delegation, and agent orchestration.
 
-## Selected production work
-
-| Project | My contribution |
-| --- | --- |
-| Lighthouse Learning · Education platforms | Built APIs and React workflows for attendance, notifications, parent–teacher communication, and certificate issuance. The platforms serve 200,000+ students across 2,000+ preschools and 60 K–12 schools. |
-| G8keeper · Infrastructure monitoring | Built a server agent and asynchronous metrics ingestion, plus uptime checks, database query monitoring, and AWS SNS alerting. |
-| FINHAAT · Insurance ERP | Delivered workflows for quotes, issuance, renewals, claims intake, and reporting with role-based access. |
-| GenAI · Education and document processing | Built retrieval-augmented teaching and learning assistants, research-paper evaluation, and a meeting assistant that indexes speaker-labeled transcripts for search. |
-
 ## Technical skills
 
 | Area | Technologies |
