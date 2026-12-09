@@ -25,6 +25,7 @@ I have 7+ years of experience building Python APIs, React applications, and AWS 
 ## Public repositories
 
 - [InkOver](https://github.com/ggamit1/InkOver)
+- [CordBeam](https://github.com/ggamit1/CordBeam) · USB file transfer between macOS and Android
 - [Browse my GitHub repositories](https://github.com/ggamit1?tab=repositories)
 
 ## Education and certifications
