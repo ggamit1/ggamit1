@@ -4,6 +4,8 @@
 
 I have 7+ years of experience building Python APIs, React applications, and AWS services. At Codefire Technologies, I lead a team of 4–5 developers, own APIs used by web, iOS, and Android clients, and take features from requirements through release. My recent work includes production GenAI applications for document processing, retrieval, and education.
 
+**Current focus:** Agentic AI and multi-agent workflows, including LLM tool calling, task delegation, and agent orchestration.
+
 ## Selected production work
 
 | Project | My contribution |
