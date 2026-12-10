@@ -2,27 +2,24 @@
 
 **Senior Python Full Stack Engineer & Team Lead** · Noida, India
 
-I have 7+ years of experience building Python APIs, React applications, and AWS services. At Codefire Technologies, I lead a team of 4–5 developers, own APIs used by web, iOS, and Android clients, and take features from requirements through release. My recent work includes production GenAI applications for document processing, retrieval, and education.
+Senior Python Full Stack Engineer and Team Lead with 7+ years of experience building scalable backend APIs (Django, FastAPI), React.js applications, and AWS cloud services. At Codefire Technologies, I lead a team of 4–5 developers, own APIs powering web, iOS, and Android clients, and deliver production GenAI, RAG, and document-processing systems from requirements to release.
 
-**Current focus:** Agentic AI and multi-agent workflows, including LLM tool calling, task delegation, and agent orchestration.
+**Current focus:** Agentic AI and multi-agent workflows—LLM tool calling, task delegation, and agent orchestration.
 
 ## Technical skills
 
-| Area | Technologies |
+| Category | Technologies |
 | --- | --- |
 | Backend | Python, Django, Django REST Framework, FastAPI, Pydantic, REST APIs, async services |
 | Frontend | JavaScript, React.js, Hooks, Redux Toolkit, Context API |
-| Data and cloud | PostgreSQL, MySQL, MongoDB, Redis, Kafka, AWS EC2, Lambda, RDS, S3, SNS, CloudWatch |
-| Generative AI | RAG, LangChain, OpenAI and Anthropic APIs, embeddings, Pinecone, semantic search, SpeechBrain |
+| Data & Cloud | PostgreSQL, MySQL, MongoDB, Redis, Kafka, AWS (EC2, Lambda, RDS, S3, SNS, CloudWatch) |
+| LLM & Agentic AI | OpenAI & Anthropic APIs, LangChain, multi-agent workflows, tool calling, agent orchestration, SpeechBrain |
+| RAG & Search | Retrieval-Augmented Generation (RAG), embeddings, Pinecone, semantic search, hybrid/BM25 retrieval |
 
-## Public repositories
+## Featured projects
 
-- [InkOver](https://github.com/ggamit1/InkOver)
-- [CordBeam](https://github.com/ggamit1/CordBeam) · USB file transfer between macOS and Android
-- [Browse my GitHub repositories](https://github.com/ggamit1?tab=repositories)
+- **[InkOver](https://github.com/ggamit1/InkOver)** (`Swift` · `macOS`) — Open-source macOS screen annotation app with live drawing over apps, cursor highlighting, and a whiteboard for presentations, live coding, and lessons.
+- **[CordBeam](https://github.com/ggamit1/CordBeam)** (`Swift` · `macOS`) — Native macOS app for fast, reliable USB file transfers between macOS and Android devices.
+- **[rag-workbench](https://github.com/ggamit1/rag-workbench)** (`Python` · `FastAPI`) — Local document Q&A workbench featuring BM25 and hybrid search, cited answers, and retrieval evaluation.
 
-## Education and certifications
-
-MCA, Dr. A.P.J. Abdul Kalam Technical University · BCA, Dr. Bhimrao Ambedkar University
-
-Generative AI (Coursera) · Python (Udemy) · Computer Vision (PyImageSearch)
+[Browse all GitHub repositories →](https://github.com/ggamit1?tab=repositories)
